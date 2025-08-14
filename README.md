@@ -33,17 +33,14 @@ GET http://localhost:3000/students
 **Sample Response (truncated)**
 ```json
 [
-  {
-    "id": 1,
-    "firstName": "Terry",
-    "lastName": "Medhurst",
-    "age": 50,
-    "gender": "male",
-    "email": "atuny0@sohu.com",
-    "phone": "+63 791 675 8914",
-    "city": "Washington",
-    "university": "Capitol University"
-  }
+    {
+        "id": 31,
+        "firstName": "Abhay",
+        "lastName": "Shukla",
+        "email": "abhshukla002@gmail.com",
+        "age": 22,
+        "gender": "male"
+    }
 ]
 ```
 
@@ -68,14 +65,11 @@ POST http://localhost:3000/students
 Content-Type: application/json
 
 {
-  "firstName": "Ada",
-  "lastName": "Lovelace",
-  "age": 28,
-  "gender": "female",
-  "email": "ada@example.com",
-  "phone": "+1 555 0100",
-  "city": "London",
-  "university": "University of London"
+        "firstName": "Abhay",
+        "lastName": "Shukla",
+        "email": "abhshukla002@gmail.com",
+        "age": 22,
+        "gender": "male"
 }
 ```
 
@@ -107,11 +101,4 @@ GET http://localhost:3000/dashboard/stats
     }
 }
 
-## Implementation Notes
-- Uses **in-memory** array for storage (no database).
-- On server start, performs a one-time fetch from `dummyjson.com/users` and maps fields to a simple schema.
-- Provides minimal validation on `POST /students`.
-- Clean, readable Express setup with `morgan` logging and `cors` enabled.
 
-## Brief Implementation Summary
-See **`Brief_Implementation_Summary.md`** for a concise description of architecture and decisions.

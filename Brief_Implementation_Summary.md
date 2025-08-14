@@ -18,8 +18,3 @@
 - **Validation** performed inline for simplicity (no external validation lib).
 - **Stats** calculated on demand to avoid premature complexity.
 
-## Future Enhancements (out of scope)
-- Persist data to a database.
-- Split routes/controllers/services into separate modules.
-- Add pagination/filtering to `/students`.
-- Add Joi/Zod for richer validation & error messages.
