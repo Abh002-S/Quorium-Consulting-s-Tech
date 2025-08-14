@@ -15,7 +15,7 @@ The API **initializes data by fetching from `https://dummyjson.com/users`** at s
 ```bash
 npm install
 npm start
-# server starts on http://localhost:3000
+# server starts on  local (http://localhost:3000)  and deployes on (https://quorium-consulting-s-tech.onrender.com)
 ```
 
 > On first boot the server fetches data from `https://dummyjson.com/users` and normalizes it into a lean `student` schema.
@@ -27,7 +27,7 @@ Returns all students currently stored in memory.
 
 **Request**
 ```
-GET http://localhost:3000/students
+GET https://quorium-consulting-s-tech.onrender.com/students
 ```
 
 **Sample Response (truncated)**
@@ -49,7 +49,7 @@ Returns a single student by numeric ID.
 
 **Request**
 ```
-GET http://localhost:3000/students/1
+GET https://quorium-consulting-s-tech.onrender.com/students/1
 ```
 
 **Possible Responses**
@@ -61,7 +61,7 @@ Adds a new student to the in-memory store. Returns the created resource with its
 
 **Request**
 ```
-POST http://localhost:3000/students
+POST https://quorium-consulting-s-tech.onrender.com/students
 Content-Type: application/json
 
 {
@@ -87,7 +87,7 @@ Returns a small stats snapshot computed from the in-memory students.
 
 **Request**
 ```
-GET http://localhost:3000/dashboard/stats
+GET https://quorium-consulting-s-tech.onrender.com/dashboard/stats
 ```
 
 **Sample Response**
